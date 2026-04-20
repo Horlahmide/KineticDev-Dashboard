@@ -1,0 +1,35 @@
+/* NotFound Page Styles */
+.error-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 1rem;
+}
+.notfound-container {
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.notfound-card {
+  padding: 5rem 3rem;
+  max-width: 600px;
+  width: 100%;
+}
+
+.notfound-icon {
+  font-size: 6rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+}
+.error-text {
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .notfound-card {
+    padding: 3rem 1.5rem;
+  }
+}

@@ -1,0 +1,229 @@
+/* Weather Page Styles */
+
+.weather-header {
+  margin-bottom: 2rem;
+}
+
+.weather-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.weather-subtitle {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.input-card-glass {
+  width: 31rem;
+  height: auto;
+  align-self: center;
+  margin-bottom: 2rem;
+}
+
+.weather-search-form {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.weather-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+@keyframes weather-spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.weather-spinner {
+  font-size: 3rem;
+  color: var(--primary);
+  animation: weather-spin 1s linear infinite;
+}
+
+.weather-error {
+  background-color: var(--error-bg);
+  color: var(--error);
+  padding: 1rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Hero Weather Card */
+.weather-hero-card {
+  grid-column: span 12 / span 12;
+  background: linear-gradient(
+    135deg,
+    var(--surface-low) 0%,
+    var(--surface-container) 100%
+  );
+  border: 1px solid var(--primary-container);
+  padding: 2rem;
+}
+
+.weather-hero-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.weather-hero-icon {
+  font-size: 6rem;
+  color: var(--primary);
+  filter: drop-shadow(0 0 10px var(--primary-glow));
+}
+
+.weather-current-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+.weather-temp {
+  font-size: 3.75rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.weather-condition {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+
+.weather-details-divider {
+  display: flex;
+  gap: 2rem;
+  border-left: 1px solid var(--outline-variant);
+  padding-left: 2rem;
+  margin-left: auto;
+}
+
+.weather-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.weather-detail-value {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.weather-detail-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Forecast Section */
+.weather-forecast-section {
+  grid-column: span 12 / span 12;
+  margin-top: 2rem;
+}
+
+.weather-forecast-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.weather-forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.weather-forecast-card {
+  grid-column: span 4 / span 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.weather-forecast-date {
+  font-weight: 700;
+}
+
+.weather-forecast-icon {
+  font-size: 2rem;
+  color: var(--primary);
+  margin: 0.5rem 0;
+}
+
+.weather-forecast-temp {
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.weather-forecast-sun {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1024px) {
+  .weather-forecast-card {
+    grid-column: span 4 / span 4;
+  }
+}
+
+@media (max-width: 768px) {
+  .input-card-glass {
+    width: 100%;
+  }
+
+  .weather-search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .weather-search-form > button {
+    width: 100%;
+  }
+
+  .weather-hero-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .weather-details-divider {
+    border-left: none;
+    padding-left: 0;
+    margin-left: 0;
+    border-top: 1px solid var(--outline-variant);
+    padding-top: 1.5rem;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .weather-forecast-card {
+    grid-column: span 12 / span 12;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+  }
+
+  .weather-forecast-icon {
+    margin: 0;
+  }
+}
